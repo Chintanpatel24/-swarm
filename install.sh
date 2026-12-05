@@ -2,7 +2,7 @@
 # ==============================================================================
 # /swarm - Auto-Installer for Google Antigravity
 # Multi-Agent Swarm Orchestration Team for Gemini
-# Repo: https://github.com/berlin-566/-swarm
+# Repo: https://github.com/Chintanpatel24/-swarm
 # Zero-Emoji Policy Enforced
 # ==============================================================================
 
@@ -57,7 +57,7 @@ else
     echo -e "[INFO] Installation Mode: ${YELLOW}Global (~/.gemini/config/)${NC}"
 fi
 
-REPO_RAW_URL="https://raw.githubusercontent.com/berlin-566/-swarm/main"
+REPO_RAW_URL="https://raw.githubusercontent.com/Chintanpatel24/-swarm/main"
 
 # Step 1: Clean legacy /agents installation to avoid clashes
 if [[ -d "${LEGACY_SKILLS_DIR}" ]]; then
@@ -103,7 +103,7 @@ if [[ -n "${SCRIPT_DIR}" && -f "${SCRIPT_DIR}/SKILL.md" ]]; then
         cp -rf "${SCRIPT_DIR}/rules/"* "${PLUGINS_DIR}/rules/"
     fi
 else
-    echo -e "[INFO] Downloading latest files from GitHub (${CYAN}berlin-566/-swarm${NC})..."
+    echo -e "[INFO] Downloading latest files from GitHub (${CYAN}Chintanpatel24/-swarm${NC})..."
     
     # Check download utility
     DOWNLOAD_CMD=""

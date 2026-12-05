@@ -3,7 +3,7 @@
 > **Multi-agent autonomous engineering team orchestra for Gemini in Google Antigravity.**  
 > Transforms `/swarm` into a full-fledged collaborative engineering organization: agents communicate with each other over an inter-agent message bus, track tasks on an active state machine, enforce contract-driven architectures, author tests before code, perform adversarial reviews, run automated QA, and execute self-healing repair loops until full project delivery.
 
-[![Antigravity Skill](https://img.shields.io/badge/Antigravity-Skill-blue?style=flat-square)](https://github.com/berlin-566/-swarm)
+[![Antigravity Skill](https://img.shields.io/badge/Antigravity-Skill-blue?style=flat-square)](https://github.com/Chintanpatel24/-swarm)
 [![Gemini Models](https://img.shields.io/badge/Gemini-3.8_Pro_%26_Flash-orange?style=flat-square)](https://deepmind.google/technologies/gemini/)
 [![Zero-Emoji Compliant](https://img.shields.io/badge/Policy-Zero--Emoji-success?style=flat-square)](scripts/emoji_linter.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
@@ -15,7 +15,7 @@
 Install the complete swarm suite with a single command:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/berlin-566/-swarm/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Chintanpatel24/-swarm/main/install.sh | bash
 ```
 
 ### What the Auto-Installer Handles
@@ -31,7 +31,7 @@ curl -fsSL https://raw.githubusercontent.com/berlin-566/-swarm/main/install.sh |
 To install only into the current project repository (`.swarm/`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/berlin-566/-swarm/main/install.sh | bash -s -- --local
+curl -fsSL https://raw.githubusercontent.com/Chintanpatel24/-swarm/main/install.sh | bash -s -- --local
 ```
 
 ---
@@ -175,7 +175,7 @@ Antigravity prompts you to select the agents you want on your swarm team, boots 
 If you prefer not to use `curl`, clone the repository and run the local installer:
 
 ```bash
-git clone https://github.com/berlin-566/-swarm.git /tmp/-swarm
+git clone https://github.com/Chintanpatel24/-swarm.git /tmp/-swarm
 /tmp/-swarm/install.sh
 rm -rf /tmp/-swarm
 ```
